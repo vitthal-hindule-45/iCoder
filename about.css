@@ -1,0 +1,8 @@
+.row-featurette{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#nature{
+    margin-right:80px;
+}
